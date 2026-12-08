@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karnopp Distribuidora | Comércio e distribuição de rações — Pelotas/RS</title>
+<meta name="description" content="Distribuidora familiar com matriz em Pelotas/RS. Representamos marcas que agregam valor ao seu negócio e atendemos toda a região Sul do Rio Grande do Sul.">
+<meta property="og:title" content="Karnopp Distribuidora">
+<meta property="og:description" content="Representando marcas que agregam valor ao seu negócio. Pelotas/RS — região Sul do Rio Grande do Sul.">
+<meta property="og:image" content="https://www.karnoppdistribuidora.com.br/logo-karnopp.png">
+<meta property="og:url" content="https://www.karnoppdistribuidora.com.br/">
+<meta name="theme-color" content="#0B1F4D">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Saira:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F4D;
+  --royal:#15409C;
+  --blue:#0A78D8;
+  --sky:#00AAFF;
+  --ink:#0A0A0A;
+  --gray:#505050;
+  --mist:#F3F6FA;
+  --line:rgba(10,10,10,.14);
+  --grad:linear-gradient(135deg,#15409C 0%,#0A78D8 55%,#00AAFF 100%);
+  --pad:clamp(16px,4vw,56px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,sans-serif;font-variation-settings:"wdth" 100;color:var(--ink);background:#fff;font-size:15px;line-height:1.6;letter-spacing:.06em;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wide{font-variation-settings:"wdth" 125}
+.label{font-family:"Saira",sans-serif;font-weight:400;font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gray)}
+
+/* barra de aviso */
+.topbar{background:var(--navy);color:#fff;text-align:center;font-size:13px;padding:10px var(--pad);letter-spacing:.08em}
+.topbar b{color:var(--sky);font-weight:500}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.scrolled{border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 var(--pad)}
+.nav-left{display:flex;align-items:center;gap:22px}
+.burger{width:30px;height:16px;position:relative;background:none;border:0;cursor:pointer}
+.burger span{position:absolute;left:0;right:0;height:2px;background:var(--ink);transition:.3s}
+.burger span:first-child{top:3px}.burger span:last-child{bottom:3px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img.k{height:30px;width:auto}
+.brand img.wm{height:22px;width:auto}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{text-decoration:none;font-size:12px;text-transform:uppercase;letter-spacing:.14em;padding:6px 0;background:linear-gradient(var(--sky),var(--sky)) 0 100%/0 2px no-repeat;transition:background-size .3s}
+.nav ul a:hover{background-size:100% 2px}
+
+/* menu lateral */
+.drawer{position:fixed;inset:0;z-index:100;pointer-events:none}
+.drawer .shade{position:absolute;inset:0;background:rgba(11,31,77,.45);opacity:0;transition:opacity .4s}
+.drawer aside{position:absolute;top:0;left:0;bottom:0;width:min(420px,88vw);background:var(--navy);color:#fff;padding:28px var(--pad);transform:translateX(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1);display:flex;flex-direction:column}
+.drawer.open{pointer-events:auto}
+.drawer.open .shade{opacity:1}
+.drawer.open aside{transform:none}
+.drawer .close{align-self:flex-start;background:none;border:0;color:#fff;font:inherit;font-size:12px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.drawer nav{margin-top:64px;display:flex;flex-direction:column;gap:14px}
+.drawer nav a{text-decoration:none;font-size:clamp(26px,4vw,34px);font-variation-settings:"wdth" 125;font-weight:700;text-transform:uppercase;letter-spacing:.02em;transition:color .2s}
+.drawer nav a:hover{color:var(--sky)}
+.drawer .foot{margin-top:auto;font-size:13px;opacity:.7}
+
+/* botão-link sublinhado (como na referência) */
+.ulink{display:inline-block;margin-top:26px;text-decoration:none;text-transform:uppercase;font-size:12px;letter-spacing:.16em;padding-bottom:6px;border-bottom:1px solid currentColor;transition:color .2s,border-color .2s}
+.ulink:hover{color:var(--blue);border-color:var(--sky)}
+.btn{display:inline-block;margin-top:28px;padding:16px 34px;background:var(--ink);color:#fff;text-decoration:none;text-transform:uppercase;font-size:12px;letter-spacing:.18em;transition:background .3s}
+.btn:hover{background:var(--royal)}
+.btn.light{background:#fff;color:var(--navy)}
+.btn.light:hover{background:var(--sky);color:#fff}
+
+/* hero */
+.hero-text{padding:clamp(40px,7vw,96px) var(--pad) clamp(32px,5vw,64px);max-width:980px}
+.hero-text h1{font-size:clamp(22px,2.4vw,28px);font-weight:500;text-transform:uppercase;letter-spacing:.08em;margin:14px 0 22px}
+.hero-text p{max-width:720px}
+.hero-text p+p{margin-top:14px}
+.hero-panel{position:relative;height:clamp(360px,72vh,760px);background:var(--grad);overflow:hidden}
+.hero-panel .bigk{position:absolute;right:-6%;top:50%;width:min(78vw,980px);transform:translateY(-50%);filter:brightness(0) invert(1);opacity:.14}
+.hero-panel .statement{position:absolute;left:var(--pad);bottom:clamp(28px,6vw,72px);color:#fff;max-width:900px}
+.hero-panel .statement .label{color:rgba(255,255,255,.8)}
+.hero-panel h2{font-size:clamp(40px,8vw,118px);line-height:.92;font-weight:800;font-variation-settings:"wdth" 125;text-transform:uppercase;letter-spacing:-.01em;margin-top:14px}
+.stripes{position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px)}
+
+/* metade texto / metade imagem */
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 110px)}
+.split.rev .media{order:-1}
+.split .copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,7vw,110px) var(--pad)}
+.split .copy h3{font-size:clamp(20px,2vw,24px);font-weight:500;text-transform:uppercase;letter-spacing:.08em;margin:14px 0 22px}
+.split .copy p{max-width:560px}
+.split .copy p+p{margin-top:14px}
+.media{position:relative;overflow:hidden;min-height:420px;display:flex;align-items:center;justify-content:center}
+.media.g1{background:var(--grad)}
+.media.g2{background:var(--navy)}
+.media.g3{background:var(--mist)}
+.media .num{font-variation-settings:"wdth" 125;font-weight:800;font-size:clamp(72px,11vw,180px);line-height:.9;color:#fff;letter-spacing:-.02em;text-align:center;position:relative;z-index:2}
+.media .num small{display:block;font-family:"Saira";font-weight:400;font-size:13px;letter-spacing:.42em;margin-top:22px;opacity:.85}
+.media.g3 .num{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.media.g3 .num small{color:var(--gray);-webkit-text-fill-color:var(--gray)}
+.media .ghost{position:absolute;width:120%;left:-10%;bottom:-30%;opacity:.12;filter:brightness(0) invert(1)}
+.media.g3 .ghost{filter:none;opacity:.08}
+.media .kfull{width:62%;max-width:420px;position:relative;z-index:2;filter:drop-shadow(0 30px 40px rgba(11,31,77,.25))}
+
+/* faixa rolante */
+.marquee{background:var(--ink);color:#fff;overflow:hidden;padding:22px 0;white-space:nowrap}
+.marquee .track{display:inline-flex;gap:48px;animation:roll 36s linear infinite;padding-left:48px}
+.marquee span{font-variation-settings:"wdth" 125;font-weight:700;font-size:clamp(18px,2.2vw,28px);text-transform:uppercase;letter-spacing:.04em}
+.marquee i{font-style:normal;color:var(--sky)}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* citação */
+.quote{padding:clamp(70px,11vw,160px) var(--pad);text-align:center}
+.quote blockquote{font-size:clamp(22px,3.2vw,42px);line-height:1.3;font-weight:400;letter-spacing:.01em;max-width:1100px;margin:22px auto 0}
+.quote blockquote em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600}
+.quote cite{display:block;margin-top:28px;font-style:normal}
+
+/* duas colunas */
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);padding:clamp(60px,9vw,120px) var(--pad);border-top:1px solid var(--line)}
+.twin h3{font-size:clamp(28px,4vw,54px);line-height:1;font-weight:800;font-variation-settings:"wdth" 125;text-transform:uppercase;margin-top:14px}
+.cards{display:grid;gap:0}
+.card{padding:28px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:56px 1fr;gap:18px}
+.card:first-child{border-top:1px solid var(--line)}
+.card .n{font-family:"Saira";color:var(--blue);font-size:13px;letter-spacing:.2em;padding-top:3px}
+.card h4{font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px}
+.card p{color:#333}
+
+/* valores */
+.values{background:var(--mist);padding:clamp(60px,9vw,120px) var(--pad)}
+.values-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:48px}
+.values-head h3{font-size:clamp(28px,4vw,54px);line-height:1;font-weight:800;font-variation-settings:"wdth" 125;text-transform:uppercase;margin-top:14px;max-width:760px}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+.v{background:#fff;padding:32px 26px 36px;min-height:240px;display:flex;flex-direction:column;transition:background .35s,color .35s}
+.v:hover{background:var(--royal);color:#fff}
+.v:hover p{color:rgba(255,255,255,.85)}
+.v .ico{width:38px;height:38px;border-radius:50%;background:var(--grad);margin-bottom:auto}
+.v h4{font-variation-settings:"wdth" 125;font-weight:700;font-size:20px;text-transform:uppercase;letter-spacing:.02em;margin:28px 0 8px}
+.v p{font-size:14px;color:#444;transition:color .35s}
+
+/* banner final */
+.closing{position:relative;background:var(--navy);color:#fff;padding:clamp(80px,12vw,170px) var(--pad);overflow:hidden}
+.closing .bigk{position:absolute;right:-8%;bottom:-25%;width:min(70vw,820px);opacity:.18}
+.closing h2{position:relative;font-size:clamp(40px,8vw,120px);line-height:.92;font-weight:800;font-variation-settings:"wdth" 125;text-transform:uppercase}
+.closing h2 span{color:var(--sky)}
+.closing p{position:relative;max-width:560px;margin-top:26px;opacity:.85}
+.contact-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:56px;max-width:1100px}
+.contact-grid div{border-top:1px solid rgba(255,255,255,.25);padding-top:16px}
+.contact-grid .label{color:rgba(255,255,255,.6)}
+.contact-grid p{margin-top:8px;opacity:1;font-size:16px}
+
+/* rodapé */
+footer{background:var(--ink);color:#fff;padding:64px var(--pad) 32px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.15)}
+footer .wm{width:min(320px,80%)}
+footer h5{font-family:"Saira";font-weight:400;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:8px;font-size:14px}
+footer ul a{text-decoration:none;opacity:.85}
+footer ul a:hover{color:var(--sky);opacity:1}
+.fbottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;font-size:12px;opacity:.6}
+.fbottom a{text-decoration:none}
+
+/* animação de entrada */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.marquee .track{animation:none}html{scroll-behavior:auto}}
+
+/* responsivo */
+@media (max-width:900px){
+  .nav ul{display:none}
+  .split{grid-template-columns:1fr;min-height:0}
+  .split.rev .media{order:0}
+  .media{min-height:360px}
+  .twin{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .vgrid{grid-template-columns:1fr}
+  .brand img.wm{height:17px}
+  .v{min-height:0}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">Atendendo <b>toda a região Sul</b> do Rio Grande do Sul · Matriz em Pelotas/RS</div>
+
+<header id="top">
+  <div class="nav">
+    <div class="nav-left">
+      <button class="burger" aria-label="Abrir menu" aria-expanded="false" id="burger"><span></span><span></span></button>
+      <a class="brand" href="#top" aria-label="Karnopp Distribuidora — início">
+        <img class="k" src="k.png" alt="">
+        <img class="wm" src="wordmark.png" alt="Karnopp Distribuidora">
+      </a>
+    </div>
+    <ul>
+      <li><a href="#quem-somos">Quem somos</a></li>
+      <li><a href="#o-que-fazemos">O que fazemos</a></li>
+      <li><a href="#valores">Valores</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="shade" data-close></div>
+  <aside>
+    <button class="close" data-close>✕ &nbsp;Fechar</button>
+    <nav>
+      <a href="#quem-somos" data-close>Quem somos</a>
+      <a href="#gestao" data-close>Gestão familiar</a>
+      <a href="#atuacao" data-close>Atuação</a>
+      <a href="#o-que-fazemos" data-close>O que fazemos</a>
+      <a href="#valores" data-close>Valores</a>
+      <a href="#contato" data-close>Contato</a>
+    </nav>
+    <div class="foot">Karnopp Distribuidora<br>Comércio e distribuição de rações<br>Pelotas/RS</div>
+  </aside>
+</div>
+
+<main>
+
+  <!-- HERO -->
+  <section>
+    <div class="hero-text reveal">
+      <span class="label">Distribuidora familiar · desde 2022</span>
+      <h1>Representando marcas que agregam valor ao seu negócio.</h1>
+      <p>Conectamos grandes marcas ao mercado com produtos de qualidade, parcerias sólidas e um atendimento próximo, de quem conhece a região.</p>
+      <p>Comércio e distribuição de rações em toda a região Sul do Rio Grande do Sul.</p>
+      <a class="btn" href="#contato">Seja um parceiro</a>
+    </div>
+    <div class="hero-panel">
+      <div class="stripes"></div>
+      <img class="bigk" src="k.png" alt="">
+      <div class="statement reveal">
+        <span class="label">Karnopp Distribuidora</span>
+        <h2>Crescer<br>junto.</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM SOMOS -->
+  <section class="split" id="quem-somos">
+    <div class="copy reveal">
+      <span class="label">Quem somos</span>
+      <h3>Uma distribuidora familiar, nascida em Pelotas.</h3>
+      <p>Fundada em 04 de março de 2022, com matriz localizada em Pelotas/RS, somos uma distribuidora familiar que nasceu com o propósito de construir parcerias sólidas, oferecer produtos de qualidade e contribuir para o crescimento dos negócios de nossos clientes.</p>
+      <a class="ulink" href="#gestao">Nossa gestão</a>
+    </div>
+    <div class="media g1">
+      <img class="ghost" src="k.png" alt="">
+      <div class="num reveal">2022<small>Fundada em 04 de março</small></div>
+    </div>
+  </section>
+
+  <!-- GESTÃO -->
+  <section class="split rev" id="gestao">
+    <div class="copy reveal">
+      <span class="label">Gestão familiar</span>
+      <h3>Confiança, comprometimento e proximidade.</h3>
+      <p>Com uma gestão familiar pautada na confiança, no comprometimento e na proximidade, trabalhamos diariamente para conectar grandes marcas ao mercado.</p>
+      <p>Cada cliente é atendido por quem está à frente do negócio, com a mesma dedicação desde o primeiro dia.</p>
+      <a class="ulink" href="#valores">O que nos move</a>
+    </div>
+    <div class="media g3">
+      <img class="kfull reveal" src="k.png" alt="Símbolo K da Karnopp">
+    </div>
+  </section>
+
+  <!-- ATUAÇÃO -->
+  <section class="split" id="atuacao">
+    <div class="copy reveal">
+      <span class="label">Atuação</span>
+      <h3>Toda a região Sul do Rio Grande do Sul.</h3>
+      <p>Ao longo da nossa trajetória, conquistamos espaço e ampliamos nossa atuação, atendendo atualmente toda a região Sul do Rio Grande do Sul.</p>
+      <a class="ulink" href="#contato">Fale com a gente</a>
+    </div>
+    <div class="media g2">
+      <img class="ghost" src="k.png" alt="">
+      <div class="num reveal">Sul<br>do RS<small>Matriz em Pelotas</small></div>
+    </div>
+  </section>
+
+  <!-- FAIXA -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Rações</span><i>●</i><span>Distribuição</span><i>●</i><span>Grandes marcas</span><i>●</i><span>Parceria</span><i>●</i><span>Região Sul do RS</span><i>●</i><span>Pelotas/RS</span><i>●</i>
+      <span>Rações</span><i>●</i><span>Distribuição</span><i>●</i><span>Grandes marcas</span><i>●</i><span>Parceria</span><i>●</i><span>Região Sul do RS</span><i>●</i><span>Pelotas/RS</span><i>●</i>
+    </div>
+  </div>
+
+  <!-- CITAÇÃO -->
+  <section class="quote">
+    <span class="label reveal">Nosso compromisso</span>
+    <blockquote class="reveal">Mais do que distribuir produtos, nosso compromisso é <em>construir relacionamentos, gerar oportunidades e crescer junto</em> com nossos clientes e parceiros.</blockquote>
+    <cite class="label reveal">— Família Karnopp</cite>
+  </section>
+
+  <!-- O QUE FAZEMOS -->
+  <section class="twin" id="o-que-fazemos">
+    <div class="reveal">
+      <span class="label">O que fazemos</span>
+      <h3>Comércio e distribuição de rações.</h3>
+      <a class="ulink" href="#contato">Solicitar atendimento</a>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><span class="n">01</span><div><h4>Representação de marcas</h4><p>Levamos ao mercado marcas que agregam valor ao negócio de cada cliente.</p></div></div>
+      <div class="card reveal"><span class="n">02</span><div><h4>Distribuição regional</h4><p>Logística dedicada para atender toda a região Sul do Rio Grande do Sul.</p></div></div>
+      <div class="card reveal"><span class="n">03</span><div><h4>Produtos de qualidade</h4><p>Um portfólio escolhido com critério, para quem precisa de confiança no que vende.</p></div></div>
+      <div class="card reveal"><span class="n">04</span><div><h4>Parcerias de longo prazo</h4><p>Relacionamento próximo, atendimento direto e crescimento conjunto.</p></div></div>
+    </div>
+  </section>
+
+  <!-- VALORES -->
+  <section class="values" id="valores">
+    <div class="values-head reveal">
+      <div>
+        <span class="label">Valores</span>
+        <h3>A confiança para crescer junto.</h3>
+      </div>
+      <a class="btn" href="#contato">Quero ser cliente</a>
+    </div>
+    <div class="vgrid">
+      <div class="v reveal"><span class="ico"></span><h4>Confiança</h4><p>Relações transparentes, palavra cumprida e parcerias sólidas.</p></div>
+      <div class="v reveal"><span class="ico"></span><h4>Comprometimento</h4><p>Trabalho diário para que cada entrega chegue certa e no prazo.</p></div>
+      <div class="v reveal"><span class="ico"></span><h4>Proximidade</h4><p>Gestão familiar e atendimento direto, de quem conhece a região.</p></div>
+      <div class="v reveal"><span class="ico"></span><h4>Crescimento</h4><p>Gerar oportunidades e crescer junto com clientes e parceiros.</p></div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="closing" id="contato">
+    <img class="bigk" src="k.png" alt="">
+    <span class="label" style="position:relative;color:rgba(255,255,255,.7)">Contato</span>
+    <h2>Vamos crescer<br><span>juntos?</span></h2>
+    <p>Quer revender as marcas que representamos ou conhecer nosso portfólio? Fale com a equipe Karnopp.</p>
+    <div class="contact-grid">
+      <div><span class="label">Matriz</span><p>Pelotas · RS</p></div>
+      <div><span class="label">Atendimento</span><p>Região Sul do Rio Grande do Sul</p></div>
+      <div><span class="label">Segmento</span><p>Comércio e distribuição de rações</p></div>
+      <!-- Preencher quando o cliente enviar:
+      <div><span class="label">WhatsApp</span><p><a href="https://wa.me/55XXXXXXXXXXX">(53) XXXXX-XXXX</a></p></div>
+      <div><span class="label">E-mail</span><p><a href="mailto:contato@karnoppdistribuidora.com.br">contato@karnoppdistribuidora.com.br</a></p></div>
+      <div><span class="label">Instagram</span><p><a href="https://instagram.com/">@karnopp</a></p></div>
+      -->
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="fgrid">
+    <div>
+      <img class="wm" src="wordmark-white.png" alt="Karnopp Distribuidora">
+      <p style="margin-top:22px;font-size:14px;opacity:.7;max-width:360px">Distribuidora familiar com matriz em Pelotas/RS. Representando marcas que agregam valor ao seu negócio.</p>
+    </div>
+    <div>
+      <h5>Navegação</h5>
+      <ul>
+        <li><a href="#quem-somos">Quem somos</a></li>
+        <li><a href="#o-que-fazemos">O que fazemos</a></li>
+        <li><a href="#valores">Valores</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Karnopp</h5>
+      <ul>
+        <li>Comércio e distribuição de rações</li>
+        <li>Pelotas · Rio Grande do Sul</li>
+        <li>Desde 04.03.2022</li>
+      </ul>
+    </div>
+  </div>
+  <div class="fbottom">
+    <span>© <span id="ano">2026</span> Karnopp Distribuidora. Todos os direitos reservados.</span>
+    <a href="https://www.ateliemaker.com" target="_blank" rel="noopener">Site por Ateliê MAKER</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  const header = document.querySelector('header');
+  addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 10), {passive:true});
+  const drawer = document.getElementById('drawer'), burger = document.getElementById('burger');
+  const setMenu = open => { drawer.classList.toggle('open', open); drawer.setAttribute('aria-hidden', !open); burger.setAttribute('aria-expanded', open); };
+  burger.addEventListener('click', () => setMenu(true));
+  drawer.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
